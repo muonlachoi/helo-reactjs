@@ -11,8 +11,10 @@ const MENU = [
 function Header() {
   return (
     <header className="header">
-      <img src={reactLogo} alt="React logo" width="32" height="32" />
-      <strong>Dự án nhóm</strong>
+      <NavLink to="/" className="logo">
+        <img src={reactLogo} alt="React logo" width="32" height="32" />
+        <strong>Dự án nhóm</strong>
+      </NavLink>
       <nav>
         {MENU.map((m) => (
           // NavLink tự gắn class "active" khi đang ở trang đó

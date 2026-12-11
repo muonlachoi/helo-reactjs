@@ -32,3 +32,4 @@ code { background: #eef; padding: 2px 6px; border-radius: 4px; }
 .form-stack button:disabled { opacity: .6; }
 .success { color: #059669; margin: 0; }
 .error { color: #dc2626; margin: 0; }
+.logo { display: flex; align-items: center; gap: 8px; text-decoration: none; color: #61dafb; }
